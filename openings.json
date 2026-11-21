@@ -1,1561 +1,7 @@
 {
- "generated": "2026-11-16T09:52:23",
- "count": 165,
+ "generated": "2026-11-21T14:09:40",
+ "count": 125,
  "openings": [
-  {
-   "code": "#2007",
-   "id": "2007",
-   "title": "Student Trainee (Information Technology)",
-   "company": "ARMY TRANSPORTATION",
-   "location": "Scott AFB, IL",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/891683900",
-   "majors": "Information Systems; Computer Science; Cybersecurity",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "2299"
-   ],
-   "roles": [
-    "systems-analyst",
-    "security-analyst",
-    "it-support",
-    "database-admin"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2006",
-   "id": "2006",
-   "title": "Data Analyst",
-   "company": "Animal and Plant Health Inspection Service",
-   "location": "Laurel, MD",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/891481500",
-   "majors": "All majors",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "baltimore",
-    "dc"
-   ]
-  },
-  {
-   "code": "#2008",
-   "id": "2008",
-   "title": "Data Scientist",
-   "company": "Animal and Plant Health Inspection Service",
-   "location": "Laurel, MD",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/891871500",
-   "majors": "All majors",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "baltimore",
-    "dc"
-   ]
-  },
-  {
-   "code": "#2010",
-   "id": "2010",
-   "title": "Cemetery Caretaker",
-   "company": "National Cemetery Administration",
-   "location": "Pensacola, FL",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$25-$29/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/892032400",
-   "majors": "All majors",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "4754"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2005",
-   "id": "2005",
-   "title": "Student Trainee (Human Capital Modernization Project)",
-   "company": "Office of Management and Budget",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/889832800",
-   "majors": "All majors",
-   "class_standing": "Current students",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2009",
-   "id": "2009",
-   "title": "Materials Handler",
-   "company": "Veterans Health Administration",
-   "location": "Shreveport, LA",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$22-$25/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/892016300",
-   "majors": "All majors",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "6907"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2011",
-   "id": "2011",
-   "title": "Supervisory Interior Designer",
-   "company": "Veterans Health Administration",
-   "location": "Houston, TX",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$49-$64/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov:443/job/892065100",
-   "majors": "Communications; Journalism; Graphic Design",
-   "class_standing": "Undergraduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1008"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2012",
-   "id": "2012",
-   "title": "Supply Technician",
-   "company": "Veterans Health Administration",
-   "location": "North Little Rock, AR",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$20-$25/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/892105800",
-   "majors": "Supply Chain Management; Logistics",
-   "class_standing": "High school; Undergraduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "2005"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2013",
-   "id": "2013",
-   "title": "Program Specialist",
-   "company": "Veterans Health Administration",
-   "location": "Saint Louis, MO",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$30-$39/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-16",
-   "apply_url": "https://www.usajobs.gov/job/892294100",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0303"
-   ],
-   "roles": [
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2015",
-   "id": "2015",
-   "title": "Student Trainee (Administration)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889056100",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2016",
-   "id": "2016",
-   "title": "Student Trainee (Administration)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889057300",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2017",
-   "id": "2017",
-   "title": "Student Trainee (Administration)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889058200",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2018",
-   "id": "2018",
-   "title": "Student Trainee (Administration)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889058900",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2019",
-   "id": "2019",
-   "title": "Student Trainee (Administration)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889059300",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2020",
-   "id": "2020",
-   "title": "Student Trainee (Program Technician)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889059500",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2021",
-   "id": "2021",
-   "title": "Student Trainee (Program Technician)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889060000",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2022",
-   "id": "2022",
-   "title": "Student Trainee (Program Technician)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889060300",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2023",
-   "id": "2023",
-   "title": "Student Trainee (Program Technician)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889061200",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2024",
-   "id": "2024",
-   "title": "Student Trainee (Program Technician)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889061700",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2025",
-   "id": "2025",
-   "title": "Student Trainee (Loan Specialist)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889061800",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2026",
-   "id": "2026",
-   "title": "Student Trainee (Loan Specialist)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889062900",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2027",
-   "id": "2027",
-   "title": "Student Trainee (Loan Specialist)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889063800",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2028",
-   "id": "2028",
-   "title": "Student Trainee (Loan Specialist)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889064700",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2029",
-   "id": "2029",
-   "title": "Student Trainee (Loan Specialist)",
-   "company": "Farm Service Agency",
-   "location": "20 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889065400",
-   "majors": "Business; Supply Chain Management; Economics",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1199"
-   ],
-   "roles": [
-    "financial-analyst",
-    "market-research",
-    "buyer"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2014",
-   "id": "2014",
-   "title": "Student Trainee (Soil Science)",
-   "company": "Natural Resources Conservation Service",
-   "location": "Hamilton Square, NJ",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$27/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889039100",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2030",
-   "id": "2030",
-   "title": "Student Trainee (Soil Conservation)",
-   "company": "Natural Resources Conservation Service",
-   "location": "41 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$27/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889084700",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2031",
-   "id": "2031",
-   "title": "Student Trainee (Biology)",
-   "company": "Natural Resources Conservation Service",
-   "location": "11 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889084800",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2032",
-   "id": "2032",
-   "title": "Student Trainee (Rangeland Management)",
-   "company": "Natural Resources Conservation Service",
-   "location": "14 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889084900",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2033",
-   "id": "2033",
-   "title": "Student Trainee (Forestry)",
-   "company": "Natural Resources Conservation Service",
-   "location": "2 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$27/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889085000",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2034",
-   "id": "2034",
-   "title": "Student Trainee (Engineering)",
-   "company": "Natural Resources Conservation Service",
-   "location": "22 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$27/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889085100",
-   "majors": "Engineering",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0899"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2035",
-   "id": "2035",
-   "title": "Student Trainee (Soil Conservation)",
-   "company": "Natural Resources Conservation Service",
-   "location": "29 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$28/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889085400",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2036",
-   "id": "2036",
-   "title": "Student Trainee (Agronomist)",
-   "company": "Natural Resources Conservation Service",
-   "location": "2 locations, WA",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889085700",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2037",
-   "id": "2037",
-   "title": "Student Trainee (Biology)",
-   "company": "Natural Resources Conservation Service",
-   "location": "3 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889085900",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2038",
-   "id": "2038",
-   "title": "Student Trainee (Forestry)",
-   "company": "Natural Resources Conservation Service",
-   "location": "5 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$28/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889087100",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2039",
-   "id": "2039",
-   "title": "Student Trainee (Engineering)",
-   "company": "Natural Resources Conservation Service",
-   "location": "23 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$25/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889087900",
-   "majors": "Engineering",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0899"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2040",
-   "id": "2040",
-   "title": "Student Trainee (Biology)",
-   "company": "Natural Resources Conservation Service",
-   "location": "19 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889090300",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2041",
-   "id": "2041",
-   "title": "Student Intern - Engineering",
-   "company": "Natural Resources Conservation Service",
-   "location": "22 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889091300",
-   "majors": "Engineering",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0899"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2042",
-   "id": "2042",
-   "title": "Student Intern - Soil Conservation",
-   "company": "Natural Resources Conservation Service",
-   "location": "61 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889092200",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2043",
-   "id": "2043",
-   "title": "Student Trainee (Rangeland Management)",
-   "company": "Natural Resources Conservation Service",
-   "location": "6 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889093200",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2044",
-   "id": "2044",
-   "title": "Student Intern- Agronomy",
-   "company": "Natural Resources Conservation Service",
-   "location": "2 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889093900",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2045",
-   "id": "2045",
-   "title": "Student Trainee (Soil Conservation)",
-   "company": "Natural Resources Conservation Service",
-   "location": "3 locations, PR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889226900",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2046",
-   "id": "2046",
-   "title": "Student Trainee (Engineering)",
-   "company": "Natural Resources Conservation Service",
-   "location": "San Juan, PR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889227000",
-   "majors": "Engineering",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0899"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2047",
-   "id": "2047",
-   "title": "Student Trainee (Forestry)",
-   "company": "Natural Resources Conservation Service",
-   "location": "5 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889227300",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2048",
-   "id": "2048",
-   "title": "Student Trainee (Soil Conservation)",
-   "company": "Natural Resources Conservation Service",
-   "location": "42 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$24/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889227500",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2049",
-   "id": "2049",
-   "title": "Student Trainee (Soil Science)",
-   "company": "Natural Resources Conservation Service",
-   "location": "Owensboro, KY",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889227600",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2050",
-   "id": "2050",
-   "title": "Student Trainee (Engineering)",
-   "company": "Natural Resources Conservation Service",
-   "location": "25 locations",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$24/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889227800",
-   "majors": "Engineering",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0899"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2051",
-   "id": "2051",
-   "title": "Student Trainee (Soil Conservation)",
-   "company": "Natural Resources Conservation Service",
-   "location": "4 locations, MA",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$17-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/889541100",
-   "majors": "Biology; Environmental Science; Natural Resources",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2053",
-   "id": "2053",
-   "title": "Student Volunteer (Unpaid Position)",
-   "company": "Office of Inspector General",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/892509100",
-   "majors": "All majors",
-   "class_standing": "Undergraduate",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2052",
-   "id": "2052",
-   "title": "Interdisciplinary",
-   "company": "U.S. Army Corps of Engineers",
-   "location": "Norfolk, VA",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$25-$39/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-17",
-   "apply_url": "https://www.usajobs.gov/job/891482700",
-   "majors": "Geography; GIS; Biology; Environmental Science; Natural Resources",
-   "class_standing": "Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0150",
-    "0401",
-    "0810",
-    "0854",
-    "1301",
-    "1515",
-    "1530",
-    "1550",
-    "1560"
-   ],
-   "roles": [
-    "data-analyst"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2054",
-   "id": "2054",
-   "title": "Student Trainee",
-   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
-   "location": "Los Angeles, CA",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/890244400",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2055",
-   "id": "2055",
-   "title": "Student Trainee",
-   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
-   "location": "Santa Ana, CA",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/890245300",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2056",
-   "id": "2056",
-   "title": "Student Trainee",
-   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
-   "location": "Riverside, CA",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/890247200",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2161",
-   "id": "2161",
-   "title": "Student Trainee (Psychology)",
-   "company": "U.S. Secret Service",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$22-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892819500",
-   "majors": "Psychology",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0199"
-   ],
-   "roles": [
-    "economist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2162",
-   "id": "2162",
-   "title": "Student Trainee - Administrative (Automation)",
-   "company": "U.S. Secret Service",
-   "location": "5 locations",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$13-$19/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892836800",
-   "majors": "Business Administration; Public Administration",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "baltimore",
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2163",
-   "id": "2163",
-   "title": "Information Technology Specialist (PATHWAYS)",
-   "company": "U.S. Secret Service",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892841300",
-   "majors": "Computer Science; Information Systems; Cybersecurity",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "2299"
-   ],
-   "roles": [
-    "systems-analyst",
-    "security-analyst",
-    "it-support",
-    "database-admin"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2164",
-   "id": "2164",
-   "title": "Student Trainee (Intelligence Research)",
-   "company": "U.S. Secret Service",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$18-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892847500",
-   "majors": "Economics; Psychology; Sociology; Political Science",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0199"
-   ],
-   "roles": [
-    "economist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2165",
-   "id": "2165",
-   "title": "Student Trainee (Administrative Operations)",
-   "company": "U.S. Secret Service",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$22-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892855000",
-   "majors": "Business Administration; Public Administration",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2166",
-   "id": "2166",
-   "title": "Student Trainee (Physical Scientist)",
-   "company": "U.S. Secret Service",
-   "location": "2 locations",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$22-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/892862900",
-   "majors": "Physics; Chemistry; Geology; Meteorology",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "1399"
-   ],
-   "roles": [],
-   "places": [
-    "baltimore",
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2160",
-   "id": "2160",
-   "title": "Sewing Machine Operator",
-   "company": "Veterans Health Administration",
-   "location": "Fayetteville, AR",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$21-$24/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-18",
-   "apply_url": "https://www.usajobs.gov/job/891194600",
-   "majors": "See listing",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "3111"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2057",
-   "id": "2057",
-   "title": "Student Trainee (Program Analysis) - CES Intern",
-   "company": "Defense Information Systems Agency",
-   "location": "Fort Meade, MD",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$22-$44/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-19",
-   "apply_url": "https://www.usajobs.gov/job/891974200",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "baltimore",
-    "dc"
-   ]
-  },
-  {
-   "code": "#2167",
-   "id": "2167",
-   "title": "Pathways Student Trainee (PROTOCOL)",
-   "company": "Department of State Headquarters",
-   "location": "Washington, DC",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$28-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-20",
-   "apply_url": "https://www.usajobs.gov/job/892460000",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "High school; Undergraduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2059",
-   "id": "2059",
-   "title": "Student Cooperative (Paid) - Southern Area Field Office (SAFO)",
-   "company": "Office of the Inspector General, USPS",
-   "location": "Birmingham, AL",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$20-$24/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-20",
-   "apply_url": "https://www.usajobs.gov/job/891945400",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0303"
-   ],
-   "roles": [
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2058",
-   "id": "2058",
-   "title": "Student Trainee (Psychology)",
-   "company": "Veterans Health Administration",
-   "location": "Cincinnati, OH",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$31-$40/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-20",
-   "apply_url": "https://www.usajobs.gov/job/891879400",
-   "majors": "Economics; Psychology; Sociology; Political Science",
-   "class_standing": "Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0199"
-   ],
-   "roles": [
-    "economist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2060",
-   "id": "2060",
-   "title": "Supervisory Mobility Transportation Specialist",
-   "company": "Veterans Health Administration",
-   "location": "New Orleans, LA",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$36-$47/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-20",
-   "apply_url": "https://www.usajobs.gov:443/job/892450200",
-   "majors": "Transportation; Logistics",
-   "class_standing": "Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "2101"
-   ],
-   "roles": [],
-   "places": []
-  },
   {
    "code": "#2061",
    "id": "2061",
@@ -1604,6 +50,30 @@
    "places": [
     "baltimore",
     "dc"
+   ]
+  },
+  {
+   "code": "#2170",
+   "id": "2170",
+   "title": "Student Volunteer (Unpaid Position)",
+   "company": "Office of Inspector General",
+   "location": "Washington, DC",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2026-11-23",
+   "apply_url": "https://www.usajobs.gov/job/893165400",
+   "majors": "See listing",
+   "class_standing": "Undergraduate",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": [
+    "dc",
+    "nova"
    ]
   },
   {
@@ -1681,6 +151,74 @@
    ]
   },
   {
+   "code": "#2173",
+   "id": "2173",
+   "title": "Program Documentation and AI Integration Intern",
+   "company": "Agricultural Marketing Service",
+   "location": "Kansas City, MO",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2026-11-25",
+   "apply_url": "https://www.usajobs.gov/job/893695600",
+   "majors": "See listing",
+   "class_standing": "Current students",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2174",
+   "id": "2174",
+   "title": "Cotton and Tobacco Program Intern",
+   "company": "Agricultural Marketing Service",
+   "location": "Memphis, TN",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2026-11-25",
+   "apply_url": "https://www.usajobs.gov/job/893697800",
+   "majors": "See listing",
+   "class_standing": "Current students",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2171",
+   "id": "2171",
+   "title": "Student Trainee (Information Technology) - CES Intern",
+   "company": "Defense Information Systems Agency",
+   "location": "Germany",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$18-$33/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-25",
+   "apply_url": "https://www.usajobs.gov/job/891991400",
+   "majors": "Computer Science; Information Systems; Cybersecurity",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "2299"
+   ],
+   "roles": [
+    "systems-analyst",
+    "security-analyst",
+    "it-support",
+    "database-admin"
+   ],
+   "places": []
+  },
+  {
    "code": "#2066",
    "id": "2066",
    "title": "Student Trainee (Legal)",
@@ -1725,6 +263,184 @@
    "roles": [
     "ops-specialist"
    ],
+   "places": []
+  },
+  {
+   "code": "#2172",
+   "id": "2172",
+   "title": "File Clerk",
+   "company": "Veterans Health Administration",
+   "location": "Fayetteville, AR",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$18-$23/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-25",
+   "apply_url": "https://www.usajobs.gov/job/893629700",
+   "majors": "Business Administration; Public Administration; Management",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0305"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2176",
+   "id": "2176",
+   "title": "Student Trainee (Management Analysis)",
+   "company": "Federal Energy Regulatory Commission",
+   "location": "District of Columbia, DC",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$20-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-27",
+   "apply_url": "https://www.usajobs.gov/job/893523800",
+   "majors": "Business Administration; Public Administration; Management",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0399"
+   ],
+   "roles": [
+    "management-analyst",
+    "project-specialist",
+    "ops-specialist"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2177",
+   "id": "2177",
+   "title": "Easement Assistant",
+   "company": "Natural Resources Conservation Service",
+   "location": "Washington, DC",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2026-11-27",
+   "apply_url": "https://www.usajobs.gov/job/893609000",
+   "majors": "See listing",
+   "class_standing": "Current students",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2175",
+   "id": "2175",
+   "title": "Accounting Technician",
+   "company": "Veterans Health Administration",
+   "location": "Fayetteville, AR",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$24-$31/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-27",
+   "apply_url": "https://www.usajobs.gov/job/892985600",
+   "majors": "Accounting; Finance",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0525"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2160",
+   "id": "2160",
+   "title": "Sewing Machine Operator",
+   "company": "Veterans Health Administration",
+   "location": "Fayetteville, AR",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$21-$24/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-30",
+   "apply_url": "https://www.usajobs.gov/job/891194600",
+   "majors": "See listing",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "3111"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2178",
+   "id": "2178",
+   "title": "Motor Vehicle Operator",
+   "company": "Veterans Health Administration",
+   "location": "3 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$22-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-30",
+   "apply_url": "https://www.usajobs.gov/job/893714200",
+   "majors": "See listing",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "5703"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2179",
+   "id": "2179",
+   "title": "Medical Support Assistant",
+   "company": "Veterans Health Administration",
+   "location": "Cleveland, OH",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$16-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-11-30",
+   "apply_url": "https://www.usajobs.gov/job/893817700",
+   "majors": "Nursing; Public Health; Health Sciences",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0679"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2180",
+   "id": "2180",
+   "title": "Student Trainee (Biological Sciences)",
+   "company": "U.S. Fish and Wildlife Service",
+   "location": "Dardanelle, AR",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$20-$31/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-01",
+   "apply_url": "https://www.usajobs.gov/job/893209600",
+   "majors": "Biology",
+   "class_standing": "High school; Undergraduate; Graduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0499"
+   ],
+   "roles": [],
    "places": []
   },
   {
@@ -2084,6 +800,153 @@
    "places": []
   },
   {
+   "code": "#2181",
+   "id": "2181",
+   "title": "Student Trainee (Performance Auditor) Pathways Intern",
+   "company": "Office of Inspector General",
+   "location": "3 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$26-$36/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-15",
+   "apply_url": "https://www.usajobs.gov/job/893034400",
+   "majors": "Accounting; Finance",
+   "class_standing": "Undergraduate; Graduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0599"
+   ],
+   "roles": [
+    "staff-accountant",
+    "budget-analyst",
+    "revenue-agent",
+    "financial-analyst"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2182",
+   "id": "2182",
+   "title": "Student Trainee (Financial Auditor) Pathways Intern",
+   "company": "Office of Inspector General",
+   "location": "3 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$26-$36/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-15",
+   "apply_url": "https://www.usajobs.gov/job/893035000",
+   "majors": "Accounting; Finance",
+   "class_standing": "Graduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0599"
+   ],
+   "roles": [
+    "staff-accountant",
+    "budget-analyst",
+    "revenue-agent",
+    "financial-analyst"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2183",
+   "id": "2183",
+   "title": "Student Trainee (Data Scientist) Pathways Intern",
+   "company": "Office of Inspector General",
+   "location": "2 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$27-$36/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-15",
+   "apply_url": "https://www.usajobs.gov/job/893042500",
+   "majors": "Data Science; Statistics",
+   "class_standing": "Graduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "1599"
+   ],
+   "roles": [
+    "data-analyst"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2184",
+   "id": "2184",
+   "title": "Student Trainee (General)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "Johnston, IA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-18",
+   "apply_url": "https://www.usajobs.gov/job/893569200",
+   "majors": "See listing",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2185",
+   "id": "2185",
+   "title": "Student Trainee (General)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "Knoxville, IA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-18",
+   "apply_url": "https://www.usajobs.gov/job/893570000",
+   "majors": "See listing",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2186",
+   "id": "2186",
+   "title": "Student Trainee (General)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "Iowa City, IA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$25/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-18",
+   "apply_url": "https://www.usajobs.gov/job/893570400",
+   "majors": "See listing",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
    "code": "#2071",
    "id": "2071",
    "title": "Student Trainee (Vocational Rehabilitation Counselor) Internship Program",
@@ -2401,6 +1264,54 @@
    "roles": [
     "logistician"
    ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2187",
+   "id": "2187",
+   "title": "Student Volunteer (General Legal)",
+   "company": "Commodity Futures Trading Commission",
+   "location": "4 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2027-03-19",
+   "apply_url": "https://www.usajobs.gov/job/893807600",
+   "majors": "Pre-Law; Paralegal Studies",
+   "class_standing": "Undergraduate; Graduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0999"
+   ],
+   "roles": [],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2188",
+   "id": "2188",
+   "title": "Student Volunteer",
+   "company": "Commodity Futures Trading Commission",
+   "location": "4 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2027-03-19",
+   "apply_url": "https://www.usajobs.gov/job/893810900",
+   "majors": "See listing",
+   "class_standing": "Undergraduate; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
    "places": [
     "dc",
     "nova"
@@ -3859,6 +2770,107 @@
    ],
    "roles": [],
    "places": []
+  },
+  {
+   "code": "#2189",
+   "id": "2189",
+   "title": "Logistics Management Specialist",
+   "company": "Air Force Civilian Career Training",
+   "location": "10 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$24-$65/hr",
+   "pay_type": "Paid",
+   "deadline": "2027-09-30",
+   "apply_url": "https://www.usajobs.gov/job/893027800",
+   "majors": "Business Administration; Public Administration; Management",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0346"
+   ],
+   "roles": [
+    "logistician"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2190",
+   "id": "2190",
+   "title": "Electronics Engineer",
+   "company": "Air Force Civilian Career Training",
+   "location": "Wright-Patterson AFB, OH",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$39-$62/hr",
+   "pay_type": "Paid",
+   "deadline": "2027-09-30",
+   "apply_url": "https://www.usajobs.gov/job/893069100",
+   "majors": "Engineering",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0855"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2191",
+   "id": "2191",
+   "title": "Human Resources Specialist",
+   "company": "Air Force Civilian Career Training",
+   "location": "14 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$24-$53/hr",
+   "pay_type": "Paid",
+   "deadline": "2027-09-30",
+   "apply_url": "https://www.usajobs.gov/job/893162100",
+   "majors": "Human Resources",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0201"
+   ],
+   "roles": [
+    "hr-specialist",
+    "training-specialist"
+   ],
+   "places": [
+    "baltimore",
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2192",
+   "id": "2192",
+   "title": "Logistics Management Specialist",
+   "company": "Air Force Civilian Career Training",
+   "location": "10 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$24-$63/hr",
+   "pay_type": "Paid",
+   "deadline": "2027-09-30",
+   "apply_url": "https://www.usajobs.gov/job/893171900",
+   "majors": "Business Administration; Public Administration; Management",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0346"
+   ],
+   "roles": [
+    "logistician"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
   },
   {
    "code": "#2156",
