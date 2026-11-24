@@ -1,78 +1,7 @@
 {
- "generated": "2026-11-23T08:59:18",
+ "generated": "2026-11-24T10:07:58",
  "count": 124,
  "openings": [
-  {
-   "code": "#2062",
-   "id": "2062",
-   "title": "Data Scientist Development Program (DSDP) - Entry to Expert Level",
-   "company": "National Security Agency/Central Security Service",
-   "location": "Fort Meade, MD",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$42-$94/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-23",
-   "apply_url": "https://www.usajobs.gov:443/job/892502700",
-   "majors": "Mathematics; Statistics; Data Science",
-   "class_standing": "Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "1560"
-   ],
-   "roles": [
-    "data-analyst"
-   ],
-   "places": [
-    "baltimore",
-    "dc"
-   ]
-  },
-  {
-   "code": "#2170",
-   "id": "2170",
-   "title": "Student Volunteer (Unpaid Position)",
-   "company": "Office of Inspector General",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-23",
-   "apply_url": "https://www.usajobs.gov/job/893165400",
-   "majors": "See listing",
-   "class_standing": "Undergraduate",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2063",
-   "id": "2063",
-   "title": "Medical Equipment Repairer",
-   "company": "Veterans Health Administration",
-   "location": "Little Rock, AR",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$31-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-23",
-   "apply_url": "https://www.usajobs.gov/job/892633000",
-   "majors": "All majors",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "4805"
-   ],
-   "roles": [],
-   "places": []
-  },
   {
    "code": "#2064",
    "id": "2064",
@@ -399,6 +328,32 @@
    "places": []
   },
   {
+   "code": "#2193",
+   "id": "2193",
+   "title": "Student Trainee (Mathematics And Statistics)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "3 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$15-$33/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-01",
+   "apply_url": "https://www.usajobs.gov/job/893695100",
+   "majors": "Mathematics; Statistics; Data Science",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "1599"
+   ],
+   "roles": [
+    "data-analyst"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
    "code": "#2180",
    "id": "2180",
    "title": "Student Trainee (Biological Sciences)",
@@ -463,6 +418,60 @@
    ],
    "roles": [],
    "places": []
+  },
+  {
+   "code": "#2194",
+   "id": "2194",
+   "title": "Student Trainee (Admin/Office Support)",
+   "company": "Court Services and Offender Supervision Agency for DC Headquarters",
+   "location": "District of Columbia, DC",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$22-$29/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-07",
+   "apply_url": "https://www.usajobs.gov/job/893981700",
+   "majors": "Business Administration; Public Administration",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0399"
+   ],
+   "roles": [
+    "management-analyst",
+    "project-specialist",
+    "ops-specialist"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2195",
+   "id": "2195",
+   "title": "Student Cooperative for the Research and Insights Solution Center (RISC) (PAID)",
+   "company": "Office of the Inspector General, USPS",
+   "location": "Arlington, VA",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$22-$27/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-08",
+   "apply_url": "https://www.usajobs.gov/job/893983700",
+   "majors": "Business Administration; Public Administration; Management",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0303"
+   ],
+   "roles": [
+    "ops-specialist"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
   },
   {
    "code": "#2069",
