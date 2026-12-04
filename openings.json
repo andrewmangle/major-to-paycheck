@@ -1,54 +1,74 @@
 {
- "generated": "2026-11-24T10:07:58",
- "count": 124,
+ "generated": "2026-12-04T08:54:03",
+ "count": 118,
  "openings": [
   {
-   "code": "#2064",
-   "id": "2064",
-   "title": "Non-Law Student Volunteer",
-   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
-   "location": "Norfolk, VA",
-   "work_mode": "Hybrid",
+   "code": "#2196",
+   "id": "2196",
+   "title": "Accounting Technician",
+   "company": "Veterans Health Administration",
+   "location": "Indianapolis, IN",
+   "work_mode": "On-site",
    "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-24",
-   "apply_url": "https://www.usajobs.gov/job/892310300",
-   "majors": "All majors",
+   "pay": "$22-$29/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-04",
+   "apply_url": "https://www.usajobs.gov/job/894647200",
+   "majors": "Accounting; Finance",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "0525"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2197",
+   "id": "2197",
+   "title": "Student Trainee (Sales Store Checker)",
+   "company": "Defense Commissary Agency",
+   "location": "Norfolk, VA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$21/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-06",
+   "apply_url": "https://www.usajobs.gov/job/894429800",
+   "majors": "Supply Chain Management; Logistics",
+   "class_standing": "High school; Undergraduate",
+   "source": "USAJOBS",
+   "series": [
+    "2099"
+   ],
+   "roles": [
+    "logistician"
+   ],
+   "places": [
+    "dc",
+    "nova"
+   ]
+  },
+  {
+   "code": "#2198",
+   "id": "2198",
+   "title": "Student Trainee (Sales Store Checker)",
+   "company": "Defense Commissary Agency",
+   "location": "Norfolk, VA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$20/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-06",
+   "apply_url": "https://www.usajobs.gov/job/894429900",
+   "majors": "Supply Chain Management; Logistics",
    "class_standing": "High school; Undergraduate; Graduate",
    "source": "USAJOBS",
    "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2065",
-   "id": "2065",
-   "title": "Student Trainee (IT Specialist) Pathways Intern",
-   "company": "Office of Inspector General",
-   "location": "District of Columbia, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$28-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-24",
-   "apply_url": "https://www.usajobs.gov/job/892541100",
-   "majors": "Information Systems; Computer Science; Cybersecurity",
-   "class_standing": "Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "2299"
+    "2099"
    ],
    "roles": [
-    "systems-analyst",
-    "security-analyst",
-    "it-support",
-    "database-admin"
+    "logistician"
    ],
    "places": [
     "dc",
@@ -56,59 +76,17 @@
    ]
   },
   {
-   "code": "#2173",
-   "id": "2173",
-   "title": "Program Documentation and AI Integration Intern",
-   "company": "Agricultural Marketing Service",
-   "location": "Kansas City, MO",
+   "code": "#2199",
+   "id": "2199",
+   "title": "Student Trainee (Information Technology)",
+   "company": "ARMY TRANSPORTATION",
+   "location": "Schofield Barracks, HI",
    "work_mode": "On-site",
    "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/893695600",
-   "majors": "See listing",
-   "class_standing": "Current students",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2174",
-   "id": "2174",
-   "title": "Cotton and Tobacco Program Intern",
-   "company": "Agricultural Marketing Service",
-   "location": "Memphis, TN",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/893697800",
-   "majors": "See listing",
-   "class_standing": "Current students",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2171",
-   "id": "2171",
-   "title": "Student Trainee (Information Technology) - CES Intern",
-   "company": "Defense Information Systems Agency",
-   "location": "Germany",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$18-$33/hr",
+   "pay": "$18-$24/hr",
    "pay_type": "Paid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/891991400",
+   "deadline": "2026-12-07",
+   "apply_url": "https://www.usajobs.gov/job/894396600",
    "majors": "Computer Science; Information Systems; Cybersecurity",
    "class_standing": "High school; Undergraduate; Graduate",
    "source": "USAJOBS",
@@ -121,302 +99,6 @@
     "it-support",
     "database-admin"
    ],
-   "places": []
-  },
-  {
-   "code": "#2066",
-   "id": "2066",
-   "title": "Student Trainee (Legal)",
-   "company": "Veterans Affairs, Inspector General",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$28-$36/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/892661700",
-   "majors": "Pre-Law; Paralegal Studies",
-   "class_standing": "Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0999"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2168",
-   "id": "2168",
-   "title": "Voluntary Services Assistant",
-   "company": "Veterans Health Administration",
-   "location": "Fayetteville, AR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$22-$28/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/892754000",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0303"
-   ],
-   "roles": [
-    "ops-specialist"
-   ],
-   "places": []
-  },
-  {
-   "code": "#2172",
-   "id": "2172",
-   "title": "File Clerk",
-   "company": "Veterans Health Administration",
-   "location": "Fayetteville, AR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$18-$23/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-25",
-   "apply_url": "https://www.usajobs.gov/job/893629700",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0305"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2176",
-   "id": "2176",
-   "title": "Student Trainee (Management Analysis)",
-   "company": "Federal Energy Regulatory Commission",
-   "location": "District of Columbia, DC",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$20-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-27",
-   "apply_url": "https://www.usajobs.gov/job/893523800",
-   "majors": "Business Administration; Public Administration; Management",
-   "class_standing": "Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "0399"
-   ],
-   "roles": [
-    "management-analyst",
-    "project-specialist",
-    "ops-specialist"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2177",
-   "id": "2177",
-   "title": "Easement Assistant",
-   "company": "Natural Resources Conservation Service",
-   "location": "Washington, DC",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "Unpaid",
-   "pay_type": "Unpaid",
-   "deadline": "2026-11-27",
-   "apply_url": "https://www.usajobs.gov/job/893609000",
-   "majors": "See listing",
-   "class_standing": "Current students",
-   "source": "USAJOBS",
-   "series": [
-    "0099"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2175",
-   "id": "2175",
-   "title": "Accounting Technician",
-   "company": "Veterans Health Administration",
-   "location": "Fayetteville, AR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$24-$31/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-27",
-   "apply_url": "https://www.usajobs.gov/job/892985600",
-   "majors": "Accounting; Finance",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0525"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2160",
-   "id": "2160",
-   "title": "Sewing Machine Operator",
-   "company": "Veterans Health Administration",
-   "location": "Fayetteville, AR",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$21-$24/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-30",
-   "apply_url": "https://www.usajobs.gov/job/891194600",
-   "majors": "See listing",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "3111"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2178",
-   "id": "2178",
-   "title": "Motor Vehicle Operator",
-   "company": "Veterans Health Administration",
-   "location": "3 locations",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$22-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-30",
-   "apply_url": "https://www.usajobs.gov/job/893714200",
-   "majors": "See listing",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "5703"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2179",
-   "id": "2179",
-   "title": "Medical Support Assistant",
-   "company": "Veterans Health Administration",
-   "location": "Cleveland, OH",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$16-$26/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-11-30",
-   "apply_url": "https://www.usajobs.gov/job/893817700",
-   "majors": "Nursing; Public Health; Health Sciences",
-   "class_standing": "Current students; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0679"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2193",
-   "id": "2193",
-   "title": "Student Trainee (Mathematics And Statistics)",
-   "company": "U.S. Army Corps of Engineers",
-   "location": "3 locations",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$15-$33/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-12-01",
-   "apply_url": "https://www.usajobs.gov/job/893695100",
-   "majors": "Mathematics; Statistics; Data Science",
-   "class_standing": "High school; Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "1599"
-   ],
-   "roles": [
-    "data-analyst"
-   ],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2180",
-   "id": "2180",
-   "title": "Student Trainee (Biological Sciences)",
-   "company": "U.S. Fish and Wildlife Service",
-   "location": "Dardanelle, AR",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$20-$31/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-12-01",
-   "apply_url": "https://www.usajobs.gov/job/893209600",
-   "majors": "Biology",
-   "class_standing": "High school; Undergraduate; Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0499"
-   ],
-   "roles": [],
-   "places": []
-  },
-  {
-   "code": "#2067",
-   "id": "2067",
-   "title": "Student Trainee (IHS Extern)",
-   "company": "Indian Health Service",
-   "location": "20 locations",
-   "work_mode": "On-site",
-   "remote": false,
-   "pay": "$17-$47/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-12-02",
-   "apply_url": "https://www.usajobs.gov/job/891279900",
-   "majors": "Nursing; Public Health; Health Sciences",
-   "class_standing": "Graduate; US citizens",
-   "source": "USAJOBS",
-   "series": [
-    "0699"
-   ],
-   "roles": [],
-   "places": [
-    "dc",
-    "nova"
-   ]
-  },
-  {
-   "code": "#2068",
-   "id": "2068",
-   "title": "Airport Certification and Safety Inspector",
-   "company": "Federal Aviation Administration",
-   "location": "Fort Worth, TX",
-   "work_mode": "Hybrid",
-   "remote": false,
-   "pay": "$33-$73/hr",
-   "pay_type": "Paid",
-   "deadline": "2026-12-03",
-   "apply_url": "https://www.usajobs.gov:443/job/892224900",
-   "majors": "Criminal Justice",
-   "class_standing": "Undergraduate; Graduate",
-   "source": "USAJOBS",
-   "series": [
-    "1801"
-   ],
-   "roles": [],
    "places": []
   },
   {
@@ -446,6 +128,27 @@
     "dc",
     "nova"
    ]
+  },
+  {
+   "code": "#2200",
+   "id": "2200",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "Lakewood, CO",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$16-$43/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-07",
+   "apply_url": "https://www.usajobs.gov/job/894507100",
+   "majors": "Engineering",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0899"
+   ],
+   "roles": [],
+   "places": []
   },
   {
    "code": "#2195",
@@ -513,6 +216,31 @@
     "0099"
    ],
    "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2202",
+   "id": "2202",
+   "title": "Student Trainee (Business and Industry)",
+   "company": "ARMY TRANSPORTATION",
+   "location": "Schofield Barracks, HI",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$18-$24/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-11",
+   "apply_url": "https://www.usajobs.gov/job/894844900",
+   "majors": "Business; Supply Chain Management; Economics",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "1199"
+   ],
+   "roles": [
+    "financial-analyst",
+    "market-research",
+    "buyer"
+   ],
    "places": []
   },
   {
@@ -687,6 +415,48 @@
    ]
   },
   {
+   "code": "#2201",
+   "id": "2201",
+   "title": "Student Trainee (General)",
+   "company": "U.S. Army Corps of Engineers",
+   "location": "4 locations",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$17-$25/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-11",
+   "apply_url": "https://www.usajobs.gov/job/894510500",
+   "majors": "See listing",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2203",
+   "id": "2203",
+   "title": "Program Documentation and AI Integration Intern",
+   "company": "Agricultural Marketing Service",
+   "location": "Kansas City, MO",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "Unpaid",
+   "pay_type": "Unpaid",
+   "deadline": "2026-12-13",
+   "apply_url": "https://www.usajobs.gov/job/895241400",
+   "majors": "See listing",
+   "class_standing": "Current students",
+   "source": "USAJOBS",
+   "series": [
+    "0099"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
    "code": "#2079",
    "id": "2079",
    "title": "Summer 2027 SEC Scholars Business Program- RO (Volunteer)",
@@ -785,6 +555,27 @@
    "places": []
   },
   {
+   "code": "#2204",
+   "id": "2204",
+   "title": "Motor Vehicle Operator",
+   "company": "Veterans Health Administration",
+   "location": "North Little Rock, AR",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$22-$26/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-14",
+   "apply_url": "https://www.usajobs.gov/job/895075700",
+   "majors": "See listing",
+   "class_standing": "Current students; US citizens",
+   "source": "USAJOBS",
+   "series": [
+    "5703"
+   ],
+   "roles": [],
+   "places": []
+  },
+  {
    "code": "#2181",
    "id": "2181",
    "title": "Student Trainee (Performance Auditor) Pathways Intern",
@@ -869,6 +660,36 @@
    ]
   },
   {
+   "code": "#2205",
+   "id": "2205",
+   "title": "Student Cooperative - Office of Audit",
+   "company": "Office of the Inspector General, USPS",
+   "location": "5 locations",
+   "work_mode": "Hybrid",
+   "remote": false,
+   "pay": "$20-$27/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-15",
+   "apply_url": "https://www.usajobs.gov/job/894813600",
+   "majors": "Accounting; Finance",
+   "class_standing": "Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0599"
+   ],
+   "roles": [
+    "staff-accountant",
+    "budget-analyst",
+    "revenue-agent",
+    "financial-analyst"
+   ],
+   "places": [
+    "baltimore",
+    "dc",
+    "nova"
+   ]
+  },
+  {
    "code": "#2184",
    "id": "2184",
    "title": "Student Trainee (General)",
@@ -930,6 +751,30 @@
    ],
    "roles": [],
    "places": []
+  },
+  {
+   "code": "#2206",
+   "id": "2206",
+   "title": "Intern (Legal)",
+   "company": "U.S. International Trade Commission",
+   "location": "Washington, DC",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$28-$44/hr",
+   "pay_type": "Paid",
+   "deadline": "2026-12-18",
+   "apply_url": "https://www.usajobs.gov/job/895130000",
+   "majors": "Pre-Law; Paralegal Studies",
+   "class_standing": "Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0999"
+   ],
+   "roles": [],
+   "places": [
+    "dc",
+    "nova"
+   ]
   },
   {
    "code": "#2071",
@@ -1029,6 +874,31 @@
     "0185"
    ],
    "roles": [],
+   "places": []
+  },
+  {
+   "code": "#2207",
+   "id": "2207",
+   "title": "Student Trainee (Clerical)",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "location": "San Diego, CA",
+   "work_mode": "On-site",
+   "remote": false,
+   "pay": "$18-$23/hr",
+   "pay_type": "Paid",
+   "deadline": "2027-01-04",
+   "apply_url": "https://www.usajobs.gov/job/895237200",
+   "majors": "Business Administration; Public Administration",
+   "class_standing": "High school; Undergraduate; Graduate",
+   "source": "USAJOBS",
+   "series": [
+    "0399"
+   ],
+   "roles": [
+    "management-analyst",
+    "project-specialist",
+    "ops-specialist"
+   ],
    "places": []
   },
   {
